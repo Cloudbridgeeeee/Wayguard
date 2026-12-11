@@ -1,0 +1,16 @@
+{
+  "name": "Wayguard",
+  "short_name": "Wayguard",
+  "description": "AI road safety software that detects hazards in dashcam and CCTV video and predicts crash hotspots, so road agencies and fleets can direct patrols, repairs and routing to the highest-risk road segments.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0c0e12",
+  "theme_color": "#0c0e12",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
