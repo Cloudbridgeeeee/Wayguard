@@ -1,4 +1,4 @@
-# Wayguard — proposed AWS architecture
+# Wayguard: proposed AWS architecture
 
 Wayguard is designed on AWS to process large volumes of video securely, apply privacy filters before anything is stored, and update road-segment risk as new footage and reports arrive.
 
@@ -59,20 +59,20 @@ Drafts plain-language corridor safety briefs from confirmed hazards and approved
 
 ## Principles
 
-- **Privacy first** — Faces and plates are blurred before storage; raw video is kept only briefly.
-- **Roads, not people** — Risk is scored for road segments, never for individual drivers.
-- **Explainable hotspots** — Each hotspot shows the hazards and history behind it.
+- **Privacy first**. Faces and plates are blurred before storage; raw video is kept only briefly.
+- **Roads, not people**. Risk is scored for road segments, never for individual drivers.
+- **Explainable hotspots**. Each hotspot shows the hazards and history behind it.
 
 ## Safeguards
 
-- **Officers decide** — Wayguard recommends. Officers approve every patrol plan and repair request.
-- **Privacy filtered** — Faces and number plates are blurred automatically before any frame is stored or reviewed.
-- **Not for enforcement** — Wayguard is not used to identify drivers or issue fines. It predicts road risk.
-- **Secure video handling** — Encrypted streams, short retention for raw footage and full access logs.
+- **Officers decide**. Wayguard recommends. Officers approve every patrol plan and repair request.
+- **Privacy filtered**. Faces and number plates are blurred automatically before any frame is stored or reviewed.
+- **Not for enforcement**. Wayguard is not used to identify drivers or issue fines. It predicts road risk.
+- **Secure video handling**. Encrypted streams, short retention for raw footage and full access logs.
 
 ## MVP scope
 
-We start with one high-risk corridor and the dashcams or CCTV already covering it. Wayguard detects hazards, scores segment risk, and officers review detections and patrol plans — so we can compare incidents against the previous period.
+We start with one high-risk corridor and the dashcams or CCTV already covering it. Wayguard detects hazards, scores segment risk, and officers review detections and patrol plans, so we can compare incidents against the previous period.
 
 - Dashcam and CCTV upload
 - Six hazard classes with privacy blur
