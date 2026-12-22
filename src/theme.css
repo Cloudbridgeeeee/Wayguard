@@ -5,22 +5,22 @@
   --font-sans: "Red Hat Text", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
 
-  --color-canvas: #f5f4f1;
-  --color-surface: #fbfbfa;
-  --color-raised: #e5e4e2;
-  --color-ink: #110e1c;
-  --color-soft: #514e58;
-  --color-faint: #8e8d91;
-  --color-line: #110e1c;
-  --color-accent: #2c1f4a;
-  --color-accent2: #ffd166;
-  --color-accent3: #f8e8c2;
-  --color-mint: #dbd8db;
-  --color-deep: #201635;
-  --color-on-accent: #f5f4f1;
-  --color-good: #2f7d5b;
-  --color-warn: #c98a1e;
-  --color-bad: #c2412d;
+  --color-canvas: #0f0d1a;
+  --color-surface: #1b1925;
+  --color-raised: #25232f;
+  --color-ink: #fffcf4;
+  --color-soft: #b7b4b3;
+  --color-faint: #807d80;
+  --color-line: #ffffff;
+  --color-accent: #ffd166;
+  --color-accent2: #ffe2a0;
+  --color-accent3: #574831;
+  --color-mint: #2c2523;
+  --color-deep: #090810;
+  --color-on-accent: #0f0d1a;
+  --color-good: #3fcf8e;
+  --color-warn: #f2b445;
+  --color-bad: #ff6b6b;
 
   --radius-card: 22px;
   --radius-ctl: 12px;
@@ -28,7 +28,7 @@
 }
 
 :root {
-  color-scheme: light;
+  color-scheme: dark;
   --display-weight: 650;
   --display-tracking: -0.03em;
 }

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
-  <rect width="1200" height="630" fill="#f5f4f1"/>
-  <rect x="770" y="0" width="430" height="630" fill="#2c1f4a"/>
-  <g transform="translate(80 78) scale(0.9)"><path d="M32 4l24 14v28L32 60 8 46V18z" fill="#2c1f4a" /><path d="M32 18l12 7v14l-12 7-12-7V25z" fill="#ffd166" /></g>
-  <text x="152" y="122" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#110e1c" letter-spacing="-1">Wayguard</text>
-  <text x="80" y="300" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#110e1c" letter-spacing="-2">Safer roads start with</text>
-  <text x="80" y="376" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#110e1c" letter-spacing="-2">better prediction.</text>
-  <rect x="80" y="422" width="160" height="6" rx="3" fill="#ffd166"/>
-  <g transform="translate(820 150) scale(3.2)"><path d="M32 4l24 14v28L32 60 8 46V18z" fill="#ffd166" /><path d="M32 18l12 7v14l-12 7-12-7V25z" fill="#f5f4f1" /></g>
-  <text x="820" y="420" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f5f4f1" fill-opacity=".85">Predict road crashes</text>
-  <text x="820" y="454" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f5f4f1" fill-opacity=".85">before they happen.</text>
+  <rect width="1200" height="630" fill="#0f0d1a"/>
+  <rect x="770" y="0" width="430" height="630" fill="#ffd166"/>
+  <g transform="translate(80 78) scale(0.9)"><path d="M32 4l24 14v28L32 60 8 46V18z" fill="#ffd166" /><path d="M32 18l12 7v14l-12 7-12-7V25z" fill="#ffe2a0" /></g>
+  <text x="152" y="122" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#fffcf4" letter-spacing="-1">Wayguard</text>
+  <text x="80" y="300" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#fffcf4" letter-spacing="-2">Safer roads start with</text>
+  <text x="80" y="376" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#fffcf4" letter-spacing="-2">better prediction.</text>
+  <rect x="80" y="422" width="160" height="6" rx="3" fill="#ffe2a0"/>
+  <g transform="translate(820 150) scale(3.2)"><path d="M32 4l24 14v28L32 60 8 46V18z" fill="#ffe2a0" /><path d="M32 18l12 7v14l-12 7-12-7V25z" fill="#0f0d1a" /></g>
+  <text x="820" y="420" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#0f0d1a" fill-opacity=".85">Predict road crashes</text>
+  <text x="820" y="454" font-family="Red Hat Display, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#0f0d1a" fill-opacity=".85">before they happen.</text>
 </svg>
